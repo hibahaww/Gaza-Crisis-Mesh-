@@ -1,0 +1,9 @@
+networkx>=3.2
+matplotlib>=3.8
+
+qiskit>=1.0
+qiskit-aer>=0.14
+qiskit-optimization>=0.6
+qiskit-algorithms>=0.3
+
+scipy>=1.11

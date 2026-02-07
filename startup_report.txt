@@ -1,0 +1,45 @@
+=== Mesh Outage Simulation Report ===
+Timestamp: 2026-01-30 19:40:59
+Scenario: Operational + CentralHub
+
+== Environment / Packages ==
+Python: 3.14.2
+qiskit: yes
+qiskit-aer: yes
+qiskit-optimization: yes
+qiskit-algorithms: yes
+scipy: yes
+
+== Network State ==
+Nodes up: 28 / 28
+Edges up: 67 / 67
+Energy avg: 79.51 | Energy min: 42.75
+
+== Routing Configuration ==
+Weights: RoutingWeights(w_latency=1.0, w_congestion=1.0, w_unreliability=2.0, w_hop=0.5, w_energy=1.0)
+RL epsilon: 0.1500 (alpha=0.4, gamma=0.9)
+QUBO pruning: max_vars=24, k_alt_paths=4, neighborhood_hops=1
+QAOA: reps=1, maxiter=35
+NumPy exact fallback: vars<= 18
+
+== Last Solver Info ==
+(none)
+
+== Last Paths ==
+dijkstra: (none)
+q_learning: (none)
+quantum_qubo: (none)
+milp_highs: (none)
+milp_cplex: (none)
+milp_fallback: (none)
+
+== Performance Metrics (delivered-only averages) ==
+dijkstra: {'packets': 0.0, 'delivery_ratio': 0.0, 'avg_latency_ms': 0.0, 'avg_hops': 0.0, 'avg_cost': 0.0}
+q_learning: {'packets': 0.0, 'delivery_ratio': 0.0, 'avg_latency_ms': 0.0, 'avg_hops': 0.0, 'avg_cost': 0.0}
+quantum_qubo: {'packets': 0.0, 'delivery_ratio': 0.0, 'avg_latency_ms': 0.0, 'avg_hops': 0.0, 'avg_cost': 0.0}
+milp_highs: {'packets': 0.0, 'delivery_ratio': 0.0, 'avg_latency_ms': 0.0, 'avg_hops': 0.0, 'avg_cost': 0.0}
+milp_cplex: {'packets': 0.0, 'delivery_ratio': 0.0, 'avg_latency_ms': 0.0, 'avg_hops': 0.0, 'avg_cost': 0.0}
+milp_fallback: {'packets': 0.0, 'delivery_ratio': 0.0, 'avg_latency_ms': 0.0, 'avg_hops': 0.0, 'avg_cost': 0.0}
+
+== Summary Comparison ==
+No traffic logs yet. Run 'Run Step (Traffic)' then generate report again.
